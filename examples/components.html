@@ -1,0 +1,63 @@
+<!-- Likha Design Language — Reference Component Snippets -->
+<!-- See DESIGN_RULEBOOK.md and examples/tokens.css -->
+
+<!-- 1. Sticky Frosted-Glass Navigation + Scroll Progress Hairline -->
+<header class="lw-nav" role="banner">
+  <div class="lw-nav-inner">
+    <a class="lw-brand" href="/" aria-label="Likha Web home">
+      <svg viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
+        <rect x="13" y="4" width="17" height="17" rx="2.5" fill="#CE1126"/>
+        <rect x="6" y="13" width="17" height="17" rx="2.5" fill="#FBD116"/>
+        <rect x="1" y="1" width="17" height="17" rx="2.5" fill="#0038A8"/>
+      </svg>
+      <span>Likha <strong>Web</strong></span>
+    </a>
+    <nav class="lw-nav-links" aria-label="Primary">
+      <a href="#canvas">Canvas</a>
+      <a href="#responsive">Responsive</a>
+      <a href="#features">Capabilities</a>
+    </nav>
+    <a class="lw-pill lw-pill-primary lw-pill-sm" href="/dashboard">Open builder</a>
+  </div>
+  <div class="lw-nav-progress" aria-hidden="true"></div>
+</header>
+
+<!-- 2. Hero Copy + Pill CTA Pair -->
+<section class="lw-hero">
+  <p class="lw-eyebrow">
+    <span class="lw-dot" aria-hidden="true"></span>
+    Part of the Likha Suite · Free &amp; Open Source
+  </p>
+  <h1 class="lw-hero-title">
+    Design the web.<br>
+    <span class="lw-gradient-text">Own every line.</span>
+  </h1>
+  <p class="lw-hero-sub">
+    Visual freedom with real CSS underneath. Build responsive websites and export pure static code.
+  </p>
+  <div class="lw-hero-cta">
+    <a class="lw-pill lw-pill-primary" href="/dashboard">Start building free</a>
+    <a class="lw-pill lw-pill-ghost" href="#templates">Explore templates</a>
+  </div>
+</section>
+
+<!-- 3. Light Gallery Bento Grid Card Variants -->
+<div class="lw-bento-grid">
+  <article class="lw-bento-card lw-bento-wide lw-bento-dark" data-reveal data-tilt-card>
+    <span class="lw-bento-tag">Styling engine</span>
+    <h3>Real CSS precision, visually.</h3>
+    <p>Control Flexbox, Grid, gradients, and interactive <code>:hover</code> states with live preview.</p>
+  </article>
+
+  <article class="lw-bento-card" data-reveal data-tilt-card>
+    <span class="lw-bento-tag">Speed</span>
+    <h3>Command Palette</h3>
+    <p>Press <code>⌘K</code> anywhere to jump to pages, properties, or exports instantly.</p>
+  </article>
+
+  <article class="lw-bento-card lw-bento-wide lw-bento-accent" data-reveal data-tilt-card>
+    <span class="lw-bento-tag">Independence</span>
+    <h3>Zero lock-in. Zero subscriptions.</h3>
+    <p>Export standard static HTML &amp; CSS ready for Cloudflare Pages, GitHub Pages, or any server.</p>
+  </article>
+</div>

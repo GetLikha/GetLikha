@@ -1,0 +1,50 @@
+/* Likha Design Language — Canonical CSS Tokens
+ * Source: GetLikha/GetLikha/DESIGN_RULEBOOK.md
+ */
+
+:root {
+  /* Typography */
+  --lw-font: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Inter", system-ui, sans-serif;
+  --lw-mono: ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace;
+
+  /* Dark Obsidian Stage */
+  --lw-bg-dark: #050608;
+  --lw-surface-dark: #0d1016;
+  --lw-card-dark: #12161f;
+  --lw-border-dark: rgba(255, 255, 255, 0.1);
+  --lw-ink-light: #f5f5f7;
+  --lw-muted-light: #9ea4b0;
+
+  /* Light Gallery */
+  --lw-bg-light: #f5f5f7;
+  --lw-surface-light: #ffffff;
+  --lw-border-light: rgba(0, 0, 0, 0.08);
+  --lw-ink-dark: #1d1d1f;
+  --lw-muted-dark: #6e6e73;
+
+  /* Actions & Likha Triad */
+  --lw-blue: #2970ff;
+  --lw-blue-hover: #1a5ee8;
+  --likha-blue: #0038a8;
+  --likha-red: #ce1126;
+  --likha-gold: #fbd116;
+
+  /* Motion & Radii */
+  --lw-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --lw-radius-stage: 22px;
+  --lw-radius-bento: 28px;
+  --lw-radius-card: 24px;
+  --lw-radius-pill: 999px;
+}
+
+/* Mandatory accessibility reset */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+}
